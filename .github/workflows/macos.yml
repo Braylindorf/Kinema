@@ -28,6 +28,7 @@ jobs:
       - name: Build Kinema and all test targets
         run: swift build --disable-automatic-resolution -j 3 --build-tests
       - name: Run the model and audio tests without a physical GPU
-        run: timeout 300 swift test --disable-automatic-resolution -j 3 --skip-build --filter 'KinemaCoreTests|KinemaAudioTests'
+        timeout-minutes: 5
+        run: swift test --disable-automatic-resolution -j 3 --skip-build --filter 'KinemaCoreTests|KinemaAudioTests'
       - name: Package and verify the local release
         run: scripts/release.sh

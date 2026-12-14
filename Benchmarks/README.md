@@ -5,6 +5,8 @@ targets in release mode with three build jobs, generates the source clips once, 
 in separate test processes, in that order. It writes dated Markdown and JSON to `Benchmarks/results/`
 and returns status 1 if a recorded budget is missed.
 
+Check that [`timeout` is on your PATH](../CONTRIBUTING.md#test-a-change) before starting.
+
 - `scripts/bench.sh --prepare` creates the fixtures without timing playback or export.
 - `scripts/bench.sh --only R1` or `--only R4K` runs one reference and its budgets.
 - `scripts/bench.sh --skip-build` reuses the last release build. Use it only after building the

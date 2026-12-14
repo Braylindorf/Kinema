@@ -6,6 +6,10 @@ first-party [PrismColor package](docs/color.md).
 
 ## Test a change
 
+The local test commands and benchmark script use `timeout`. If `command -v timeout`
+finds nothing, put the GNU Coreutils version on your PATH. GitHub Actions enforces
+the test timeout directly. Building and running the editor requires neither tool.
+
 ```sh
 swift build --disable-automatic-resolution -j 3
 timeout 300 swift test --disable-automatic-resolution -j 3
