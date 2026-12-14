@@ -1,0 +1,28 @@
+{
+  "R1": {
+    "playback.dropped_frames": {"max": 0},
+    "playback.delivered_frames": {"min": 900},
+    "playback.composite_gpu_p95_ms": {"max": 4},
+    "playback.sync_max_ms": {"max": 16.667},
+    "transport.idle_frames": {"max": 0},
+    "transport.idle_cpu_percent_one_core": {"max": 0.1},
+    "mixing.block_p95_ms": {"max": 0.5334},
+    "scopes.concurrent_dropped": {"max": 0},
+    "export.speed_x": {"min": 5}
+  },
+  "R4K": {
+    "playback.dropped_frames": {"max": 0},
+    "playback.delivered_frames": {"min": 900},
+    "playback.composite_gpu_p95_ms": {"max": 6},
+    "playback.rss_peak_MB": {"max": 1200},
+    "playback.sync_max_ms": {"max": 16.667},
+    "scrub.preview_max_ms": {"max": 60},
+    "scrub.exact_max_ms": {"max": 150},
+    "scrub_avc.preview_max_ms": {"max": 60},
+    "scrub_avc.exact_max_ms": {"max": 150},
+    "transport.idle_frames": {"max": 0},
+    "transport.idle_cpu_percent_one_core": {"max": 0.1},
+    "scopes.concurrent_dropped": {"max": 0},
+    "export.speed_x": {"min": 2}
+  }
+}

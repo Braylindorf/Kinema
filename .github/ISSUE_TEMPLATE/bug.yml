@@ -1,0 +1,32 @@
+name: Bug report
+description: Describe a reproducible problem in Kinema.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove private paths, project names and media from logs.
+        For security issues, follow [the security policy](https://github.com/Braylindorf/Kinema/security/policy).
+  - type: input
+    id: system
+    attributes:
+      label: Kinema version, macOS version and Apple chip
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Begin with a new project if possible. Include the sequence settings and the operation that triggers the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What you expected and what happened
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Media details
+      description: For playback, color or export, include codec, resolution, frame rate, color tags, proxy settings and export preset if known.

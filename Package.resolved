@@ -1,0 +1,15 @@
+{
+  "originHash" : "a3625a6c4b9f9fc1a53756e6978068593712bfdf64bd16700301aa18e0680601",
+  "pins" : [
+    {
+      "identity" : "prismcolor",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Braylindorf/PrismColor",
+      "state" : {
+        "revision" : "a7c954cfa66f91972356b49979e6a1c6bef2ce46",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

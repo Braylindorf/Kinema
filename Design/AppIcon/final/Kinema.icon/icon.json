@@ -1,0 +1,27 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "extended-srgb:0.64706,0.25882,0.92549,1.00000",
+      "extended-srgb:0.64706,0.25882,0.92549,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "cinema-camera.png",
+          "name": "Opaque white glass"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
