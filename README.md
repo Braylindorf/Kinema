@@ -62,7 +62,20 @@ See the [release notes](CHANGELOG.md) before upgrading an existing project.
 
 ## Development
 
-See [Contributing](CONTRIBUTING.md) for tests and release checks, [Benchmarks](Benchmarks/README.md)
-for the reference sequences, and [Security](SECURITY.md) for private reporting.
-Kinema is distributed under the [Apache License, Version 2.0](LICENSE). [NOTICE](NOTICE)
-includes credits for PrismColor and the audio processing adapted from Spectra.
+See the [development guide](CONTRIBUTING.md) for tests and release checks and
+[Benchmarks](Benchmarks/README.md) for the reference sequences.
+
+## Contributing and license
+
+Created by **Braylin**.
+
+Bug reports are welcome. **[Open an issue](https://github.com/Braylindorf/Kinema/issues/new?template=bug.yml)**
+and include steps to reproduce the problem. For security problems, follow the
+[security policy](SECURITY.md) instead.
+
+Kinema is a solo project and doesn't accept pull requests, but you're free to fork it under
+the [Apache License 2.0](LICENSE). Forks and copies must keep the copyright notice and the
+[NOTICE](NOTICE) file, state what they changed, and not use the Kinema name or icon to suggest
+endorsement.
+
+[NOTICE](NOTICE) includes credits for PrismColor and the audio processing adapted from Spectra.
