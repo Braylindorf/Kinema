@@ -96,7 +96,12 @@ import KinemaTestSupport
         #expect(again.frameCount == source.frameCount)
         let peaks = await reopened.waveform(for: asset, range: TimeRange(start: .zero, duration: asset.info.duration), columns: 3)
         #expect(peaks.count == 4)
-        #expect(peaks.flatMap { $0 }.allSatisfy { abs($0.max - 0.8) < 0.01 && abs($0.min + 0.8) < 0.01 })
+        for channel in peaks {
+            for column in channel {
+                #expect(abs(column.max - 0.8) < 0.01)
+                #expect(abs(column.min + 0.8) < 0.01)
+            }
+        }
         #expect(try FileManager.default.contentsOfDirectory(atPath: dir.appending(path: "Audio").path).count == 2)
         await #expect(throws: CancellationError.self) {
             _ = try await reopened.audio(for: asset, sampleRate: 96_000, context: WorkContext(isCancelled: { true }))

@@ -54,10 +54,10 @@ nonisolated public struct ProjectTree: Sendable {
     public func children(of bin: UUID?) -> [ProjectItem] {
         if isSearching {
             guard bin == nil else { return [] }
-            let matches = assets.values.filter { matches($0.name) }.map { ProjectItem.asset($0.id) }
-                + sequences.values.filter { matches($0.name) }.map { ProjectItem.sequence($0.id) }
-                + self.bins.values.filter { matches($0.name) }.map { ProjectItem.bin($0.id) }
-            return sorted(matches)
+            var results = assets.values.filter { matches($0.name) }.map { ProjectItem.asset($0.id) }
+            results += sequences.values.filter { matches($0.name) }.map { ProjectItem.sequence($0.id) }
+            results += bins.values.filter { matches($0.name) }.map { ProjectItem.bin($0.id) }
+            return sorted(results)
         }
         let childBins = self.bins.values.filter { $0.parentID == bin }.map { ProjectItem.bin($0.id) }
         var items = assets.values.filter { $0.binID == bin }.map { ProjectItem.asset($0.id) }
